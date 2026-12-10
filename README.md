@@ -1,66 +1,63 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Priyanshu Sheoran, aspiring software engineer and AI/ML explorer. A camera's autofocus hunts through notifications, open tabs and a playlist, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Priyanshu Sheoran: Aspiring Software Engineer, I build projects, explore AI/ML, and turn innovative ideas into real-world solutions. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Zig?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Priyanshu Sheoran</b> · Aspiring Software Engineer. I build projects, explore AI/ML, and turn ideas into practical solutions.</p>
+<p align="center"><b>Priyanshu Sheoran</b> · Aspiring Software Engineer, I build projects, explore AI/ML, and turn innovative ideas into real-world solutions.</p>
 <p align="center"><a href="https://github.com/priyanshu2008sheoran-debug"><img src="./assets/links/website.svg" alt="github.com" height="28"></a> <a href="mailto:priyanshu26csu221@ncuindia.edu"><img src="./assets/links/email.svg" alt="priyanshu26csu221@ncuindia.edu" height="28"></a></p>
 
-**In focus.** Hi, I'm Priyanshu, a B.Tech Computer Science Engineering student who enjoys turning ideas into working software. I'm building a strong foundation in programming and problem-solving, creating projects that tackle everyday problems, and exploring Artificial Intelligence and Machine Learning.
+**In focus.** Hi, I'm Priyanshu — a B.Tech Computer Science Engineering student who enjoys turning ideas into working software. I'm building a solid foundation in programming and problem-solving, creating projects that solve everyday problems, and exploring Artificial Intelligence and Machine Learning.
 
-I believe in steady growth: **learn → build → improve → repeat.**
+I believe in steady growth: learn something → build something → improve it → repeat.
 
-🎓 **Studying:** B.Tech in Computer Science Engineering<br>
-💻 **Languages:** C, Python<br>
-🤖 **Exploring:** Artificial Intelligence & Machine Learning<br>
-🛠️ **Tools:** Git, GitHub, VS Code<br>
-🎧 **Off the keyboard:** Music, video games, travelling<br>
-🎯 **Motto:** Progress over perfection
+🎓 Studying B.Tech in Computer Science Engineering 💻 Languages C, Python 🤖 Exploring Artificial Intelligence & Machine Learning 🛠️ Tools Git, GitHub, VS Code 🎧 Off the keyboard Music, video games, travelling 🎯 Motto Progress over perfection
 
-🌟 **My Success Mantra**
 
-> *"Manzil mile ya na mile, woh uparwale ke haath mein hai, magar koshish na karna toh galat baat hai."*
+🌟 My Success Mantra
+"Manzil mile ya na mile, woh uparwale ke haath mein hai, magar koshish na karna toh galat baat hai."
 
-🧭 Whether I reach the destination is not in my hands, but giving my best effort always is.
+🧭 Whether I reach the destination is not in my hands — but giving my best effort always is.
 
-**Currently hyperfocused on:** Spotting real-world problems, finding the gaps, and building practical solutions with code and technology.
+
+
+**Currently hyperfocused on:** Currently building projects, identifying real-world problems, finding gaps, and working on practical solutions through code and technology.
 
 #### Signal
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="Year to 10 December 2026: 87 contributions on 13 active days, longest streak 3 days, 2 stars, 6 public repositories. TypeScript is the largest language by bytes." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 1,740 contributions on 239 active days, biggest hyperfocus episode 11 days and 146 contributions. Longest streak 12 days, 3,673 stars, 1,830 followers, 12 years on GitHub. Languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last year. The bigger the swing, the busier the day. The orange band marks my most intense streak: 3 days, 34 contributions (1–3 Nov 2026).
-- **Weekdays:** contributions by day of the week (busiest: Sunday).
-- **Counters:** contributions, active days, longest streak, stars, public repositories and followers.
-- **Languages:** share by bytes across my public repositories.
-- **The opening shot:** autofocus hunts through the noise, then locks on.
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 11 days and logged 146 contributions.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Mon).
+- **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
+- **Dopamine by source:** language share by bytes across public repositories.
+- **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
 
-<sub>Attention goes where interest is, and mine goes into building. Template: ADHD, from README Templates. Motion stops if your system asks for reduced motion.</sub>
+<sub>ADHD isn’t a shortage of attention. Attention goes where interest is, and when it gets there it locks on hard. Artwork: original animated SVG, generated by README Templates · template: ADHD. Motion stops if your system asks for reduced motion.</sub>
 
 </details>
 
 #### Open tabs
 
-- `TAB 01` **[FitMood](https://github.com/priyanshu2008sheoran-debug/Fitmood-Fitness-Companion)** · AI-powered home fitness companion with personalized workouts, exercise demos, nutrition guidance and progress tracking.  
-  <sub>TypeScript</sub>
-- `TAB 02` **[MausamMate](https://github.com/priyanshu2008sheoran-debug/MausamMate-weather-safety-app)** · AI-powered weather and safety app with forecasts, air quality, safety alerts and travel planning.  
-  <sub>TypeScript</sub>
-- `TAB 03` **[Number Quest](https://github.com/priyanshu2008sheoran-debug/Project_Number_Quest)** · A number-guessing game with Easy, Medium and Hard levels.  
-  <sub>C · ★ 2</sub>
+- `TAB 01` **[tidewater](https://github.com/sample-user/tidewater)** · Streaming time-series store for sensor fleets. Append-only, compressed, queryable at the edge.  
+  <sub>Rust · ★ 2.1k</sub>
+- `TAB 02` **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.  
+  <sub>TypeScript · ★ 868</sub>
+- `TAB 03` **[kiln](https://github.com/sample-user/kiln)** · Reproducible build cache that fits in a single static binary.  
+  <sub>Go · ★ 412</sub>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for stopping by." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
