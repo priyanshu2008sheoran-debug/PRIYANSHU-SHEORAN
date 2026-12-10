@@ -1,73 +1,81 @@
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Priyanshu Sheoran: Aspiring Software Engineer, I build projects, explore AI/ML, and turn innovative ideas into real-world solutions. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “Ideas everywhere. Code in progress.”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
-</picture>
-</p>
+\<!-- ANIMATED HEADER -->
 
-<p align="center"><b>Priyanshu Sheoran</b> · Aspiring Software Engineer, I build projects, explore AI/ML, and turn innovative ideas into real-world solutions.</p>
-<p align="center"><a href="mailto:priyanshu26csu221@ncuindia.edu"><img src="./assets/links/email.svg" alt="priyanshu26csu221@ncuindia.edu" height="28"></a> <a href="https://www.linkedin.com/in/priyanshu-sheoran-879b44454/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Priyanshu2026sheoran/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a> <a href="https://www.hackerrank.com/profile/priyanshu_2008s1"><img src="./assets/links/hackerrank.svg" alt="HackerRank" height="28"></a></p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Priyanshu%20Sheoran&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Priyanshu%20Sheoran\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Aspiring%20Software%20Engineer\&descAlignY=55\&descSize=18)" width="100%" />
+\</p>
 
-**In focus.** # 👋 Hi, I'm Priyanshu!
+\<h3 align="center">
+&#x20; 💻 Building Ideas Into Reality | 🚀 Learning Every Day
+\</h3>
 
-🎓 B.Tech Computer Science Engineering Student | 💻 Aspiring Developer
+\<!-- TYPING ANIMATION -->
 
-I'm passionate about programming, problem-solving and turning ideas into useful software. Currently strengthening my coding skills while exploring **Artificial Intelligence and Machine Learning**.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Software+Engineer;C+%7C+Python+Learner;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=B.Tech+Computer+Science+Student;Aspiring+Software+Engineer;C+%7C+Python+Learner;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter)" alt="Typing animation" /> \</p>
 
-### 💻 Tech Stack
-- **Languages:** C, Python
-- **Tools:** Git, GitHub, VS Code
-- **Exploring:** AI & Machine Learning
+\<p align="center">   \<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="380" alt="Coding animation" /> \</p>
 
-### 🚀 Beyond Coding
+---
+
+## 👨‍💻 About Me
+
+Hi! I'm **Priyanshu**, a B.Tech Computer Science Engineering student passionate about programming, technology and problem-solving.
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Learning C and Python.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🔍 Interested in discovering real-world problems.
+- 🚀 Building projects and turning ideas into practical solutions.
+- 🎯 Believe in progress over perfection.
+
+## 🛠️ Tech Stack
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,python,git,github,vscode,html,css&theme=dark](https://skillicons.dev/icons?i=c,python,git,github,vscode,html,css\&theme=dark)" /> \</p>
+
+## 🚀 My Projects
+
+| Project                                                                                              | Description                                 | Language   |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------- |
+| [Project Number Quest](https://github.com/priyanshu2008sheoran-debug/Project_Number_Quest)           | Number guessing game with difficulty levels | C          |
+| [FOCP-I C Programming](https://github.com/priyanshu2008sheoran-debug/FOCP-I_C_Programming_Workspace) | C programming assignments and practice      | C          |
+| [Fitmood Fitness Companion](https://github.com/priyanshu2008sheoran-debug/Fitmood-Fitness-Companion) | AI-powered fitness companion                | TypeScript |
+| [MausamMate](https://github.com/priyanshu2008sheoran-debug/MausamMate-weather-safety-app)            | Weather and safety application              | TypeScript |
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=priyanshu2008sheoran-debug&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=priyanshu2008sheoran-debug\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu2008sheoran-debug&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu2008sheoran-debug\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=priyanshu2008sheoran-debug&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=priyanshu2008sheoran-debug\&theme=tokyonight\&hide_border=true)" width="75%" /> \</p>
+
+## 🌱 Currently Focusing On
+
+- Strengthening programming fundamentals.
+- Improving problem-solving skills.
+- Exploring AI and Machine Learning.
+- Developing practical software projects.
+- Learning new technologies.
+
+## 🎯 Beyond Coding
+
 🎧 Music | 🎮 Gaming | ✈️ Travelling
 
-### 🎯 My Philosophy
-**Progress over perfection.**
+## 🌟 My Success Mantra
 
-### 🌟 My Success Mantra
-*"Manzil mile ya na mile, woh uparwale ke haath mein hai, magar koshish na karna toh galat baat hai."*
+> Manzil mile ya na mile, woh uparwale ke haath mein hai, magar koshish na karna toh galat baat hai.
 
-🧭 **Dream big. Stay curious. Keep building.**
+**Dream big. Stay curious. Keep building.**
 
-**Currently hyperfocused on:** 🚀 Currently building projects, exploring real-world problems, identifying opportunities, and turning ideas into practical solutions through code and technology.
+---
 
-#### Signal
+## 🤝 Connect With Me
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 90 contributions on 13 active days, biggest hyperfocus episode 3 days and 34 contributions. Longest streak 3 days, 2 stars, 1 followers, 1 years on GitHub. Languages: TypeScript 92%, CSS 5%, C 2%, HTML 0%, JavaScript 0%." src="./assets/adhd-signal-light.svg" width="100%">
-</picture>
-</p>
+\<p align="center">   \<a href="mailto\:priyanshu26csu221\@ncuindia.edu">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/priyanshu-sheoran-879b44454/](https://www.linkedin.com/in/priyanshu-sheoran-879b44454/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/Priyanshu2026sheoran/](https://leetcode.com/u/Priyanshu2026sheoran/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://www.hackerrank.com/profile/priyanshu_2008s1](https://www.hackerrank.com/profile/priyanshu_2008s1)">     \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />   \</a> \</p>
 
-<details>
-<summary><sub>Reading the signal</sub></summary>
+\<!-- ANIMATED FOOTER -->
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 3 days and logged 34 contributions.
-- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Sun).
-- **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
-- **Dopamine by source:** language share by bytes across public repositories.
-- **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+\</p>
 
-<sub>ADHD isn’t a shortage of attention. Attention goes where interest is, and when it gets there it locks on hard. Artwork: original animated SVG, generated by README Templates · template: ADHD. Motion stops if your system asks for reduced motion.</sub>
-
-</details>
-
-#### Open tabs
-
-- `TAB 01` **[Project_Number_Quest](https://github.com/priyanshu2008sheoran-debug/Project_Number_Quest)** · This project challenges players to guess a secret number generated by the computer within limited attempts. It offers Easy, Medium and Hard difficulty levels with different number ranges and chances. The program provides higher or lower hints after each guess and displays the final score and result based on the player's performance.  
-  <sub>C · ★ 2</sub>
-- `TAB 02` **[FOCP-I_C_Programming_Workspace](https://github.com/priyanshu2008sheoran-debug/FOCP-I_C_Programming_Workspace)** · A collection of my FOCP-I C programming assignments, practicals, and practice programs developed during my B.Tech journey. This repository covers fundamental C concepts, logical problem-solving, coding exercises, and hands-on programming practice as I build my programming skills.  
-  <sub>C</sub>
-- `TAB 03` **[Fitmood-Fitness-Companion](https://github.com/priyanshu2008sheoran-debug/Fitmood-Fitness-Companion)** · An AI-powered home fitness companion offering personalized workouts, exercise demonstrations, nutrition guidance, and progress tracking.  
-  <sub>TypeScript</sub>
-- `TAB 04` **[MausamMate-weather-safety-app](https://github.com/priyanshu2008sheoran-debug/MausamMate-weather-safety-app)** · An AI-powered weather and safety application providing weather forecasts, air quality updates, safety alerts, travel planning and personalized weather-based suggestions.  
-  <sub>TypeScript</sub>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Building. Learning. Evolving. P.S. The best is yet to come." src="./assets/adhd-end-light.svg" width="100%">
-</picture>
-</p>
+\<p align="center">
+&#x20; \<b>⭐ Thanks for visiting my profile! Let's build something amazing.\</b>
+\</p>
